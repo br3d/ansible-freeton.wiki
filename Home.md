@@ -2,7 +2,7 @@ Welcome to the ansible-freeton wiki!
 
 ### validator or full node for TON network
 
-`
+
 validator or full node for TON network
 -v|--verbosity<arg>     set verbosity level
 -h|--help       prints_help
@@ -22,4 +22,3 @@ validator or full node for TON network
 -U|--unsafe-catchain-restore<arg>       use SLOW and DANGEROUS catchain recover method
 -t|--threads<arg>       number of threads (default=7)
 -u|--user<arg>  change user
-`
