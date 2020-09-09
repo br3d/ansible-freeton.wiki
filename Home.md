@@ -20,3 +20,6 @@ Welcome to the ansible-freeton wiki!
 * -U|--unsafe-catchain-restore<arg>       use SLOW and DANGEROUS catchain recover method
 * -t|--threads<arg>       number of threads (default=7)
 * -u|--user<arg>  change user
+
+example: 
+`/srv/net.ton.dev.git/ton/build/validator-engine/validator-engine  -t "8" -C /var/ton-work/etc/ton-global.config.json --db /var/ton-work/db -l /var/log/ton/node.log -A 172800 -d`
